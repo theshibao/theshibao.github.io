@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pizza Ordering Form</title>
+</head>
+
+<body>
+
+<header>
+  <h1>Pizza Ordering Form</h1>
+</header>
+
+<main>
+
+  <section>
+    <h2>Contact Information</h2>
+
+    <form action="#" method="post">
+
+      <p>
+        <label for="inName">Name:</label>
+        <input type="text" name="inName" id="inName" required>
+      </p>
+
+      <p>
+        <label for="phone">Phone:</label>
+        <input type="tel" name="phone" id="phone" pattern="[0-9]+" title="Numbers only" required>
+      </p>
+
+      <p>
+        <label for="inEmail">Email:</label>
+        <input type="email" name="inEmail" id="inEmail" required>
+      </p>
+
+      <h2>Select Pizza Size</h2>
+
+      <p>
+        <label for="pizzaSize">Pizza Size:</label>
+        <select name="pizzaSize" id="pizzaSize" required>
+          <option value="">--Select Size--</option>
+          <option value="Medium">Medium</option>
+          <option value="Large">Large</option>
+          <option value="XLarge">XLarge</option>
+        </select>
+      </p>
+
+      <h2>Select Sauce</h2>
+
+      <p>
+        <input type="radio" name="sauce" id="marinara" value="Marinara" required>
+        <label for="marinara">Marinara</label>
+        <br>
+
+        <input type="radio" name="sauce" id="ranch" value="Ranch">
+        <label for="ranch">Ranch</label>
+        <br>
+
+        <input type="radio" name="sauce" id="noSauce" value="No Sauce">
+        <label for="noSauce">No Sauce</label>
+      </p>
+
+      <h2>Select Toppings</h2>
+
+      <p>
+        <input type="checkbox" name="toppings" id="pepperoni" value="Pepperoni">
+        <label for="pepperoni">Pepperoni</label>
+
+        <input type="checkbox" name="toppings" id="sausage" value="Sausage">
+        <label for="sausage">Sausage</label>
+        <br>
+
+        <input type="checkbox" name="toppings" id="mushroom" value="Mushroom">
+        <label for="mushroom">Mushroom</label>
+
+        <input type="checkbox" name="toppings" id="pineapple" value="Pineapple">
+        <label for="pineapple">Pineapple</label>
+        <br>
+
+        <input type="checkbox" name="toppings" id="peppers" value="Peppers">
+        <label for="peppers">Peppers</label>
+
+        <input type="checkbox" name="toppings" id="onions" value="Onions">
+        <label for="onions">Onions</label>
+      </p>
+
+      <h2>Additional Instructions</h2>
+
+      <p>
+        <textarea name="instructions" rows="4" cols="25" placeholder="Add instructions"></textarea>
+      </p>
+
+      <p>
+        <input type="submit" value="Submit">
+      </p>
+
+    </form>
+  </section>
+
+  <section>
+    <h2>List of My Favorite Games</h2>
+
+    <table border="1">
+      <tr>
+        <th>Developer</th>
+        <th>Title</th>
+        <th>Year</th>
+      </tr>
+
+      <tr>
+        <td rowspan="3">Bungie</td>
+        <td>Halo</td>
+        <td>2001</td>
+      </tr>
+
+      <tr>
+        <td>Halo 2</td>
+        <td>2004</td>
+      </tr>
+
+      <tr>
+        <td>Halo 3</td>
+        <td>2007</td>
+      </tr>
+
+      <tr>
+        <td>Mojang</td>
+        <td>Minecraft</td>
+        <td>2011</td>
+      </tr>
+
+      <tr>
+        <td colspan="3">Count: 4</td>
+      </tr>
+    </table>
+  </section>
+
+</main>
+
+</body>
+</html>
